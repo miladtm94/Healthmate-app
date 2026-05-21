@@ -1,0 +1,14 @@
+{
+  "name": "Healthmate",
+  "short_name": "Healthmate",
+  "description": "A gentle Mediterranean-style coach for metabolic health. Wellness and education — not medical advice.",
+  "start_url": "/home",
+  "display": "standalone",
+  "background_color": "#FAF7F1",
+  "theme_color": "#3D5A3A",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "categories": ["health", "lifestyle", "food"]
+}

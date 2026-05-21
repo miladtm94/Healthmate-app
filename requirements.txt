@@ -1,0 +1,3 @@
+# Healthmate currently has no Python runtime dependencies.
+# This file exists so the local virtual environment can be created and
+# installed consistently with `make install`.

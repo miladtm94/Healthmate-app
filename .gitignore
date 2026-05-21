@@ -1,0 +1,25 @@
+# Python virtual environment
+.venv/
+
+# Node / Next.js
+scaffold/node_modules/
+scaffold/.next/
+scaffold/out/
+
+# Local env files
+*.env
+.env
+.env.*
+!.env.example
+scaffold/.env.local
+scaffold/.env
+scaffold/.env.*
+scaffold/.env*.local
+!scaffold/.env.example
+
+# Tool/browser artifacts
+.playwright-mcp/
+
+# Logs and OS files
+*.log
+.DS_Store
